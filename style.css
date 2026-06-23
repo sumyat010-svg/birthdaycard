@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.birthday {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./photo/image10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.pocket {
+    width: 70%;
+}
+
+.envelope {
+    width: 400px;
+    height: 250px;
+    background-color: palevioletred;
+    position: relative;
+    transform: translateX(-10%);
+    left: 50%;
+    top: 30%;
+    z-index: 3;
+}
+
+.front {
+    position: absolute;
+    border-right: 200px solid palevioletred;
+    border-bottom: 130px solid transparent;
+    border-top: 120px solid transparent;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 200px;
+    z-index: 3;
+}
+
+.front:before {
+    content: "";
+    position: absolute;
+    border-left: 200px solid palevioletred;
+    border-bottom: 130px solid transparent;
+    border-top: 120px solid transparent;
+    width: 0;
+    height: 0;
+    top: -120px;
+    left: -200px;
+}
+
+.front::after {
+    content: "";
+    position: absolute;
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-bottom: 130px solid palevioletred;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: -200px;
+}
+
+.top {
+    position: absolute;
+    border-left: 200px solid transparent;
+    border-right: 200px solid transparent;
+    border-top: 120px solid palevioletred;
+    width: 0;
+    height: 0;
+    top: 0;
+    transform-origin: top;
+    transition: 0.5s all ease-in-out;
+}
+
+.envelope:hover .top {
+    transform: rotateX(160deg);
+    z-index: -1;
+}
+
+.text {
+    position: absolute;
+    width: 350px;
+    height: 250px;
+    background-color: rgb(243, 196, 120);
+    left: 25px;
+    top: 0;
+    transition: 0.2s all ease-in-out;
+}
+
+.envelope:hover .text {
+    transform: translateY(-100px);
+}
+
+.heart {
+    width: 20px;
+    height: 20px;
+}
+
+.happy {
+    padding-left: 10px;
+    text-transform: uppercase;
+    text-shadow: 5px 15px 10px palevioletred;
+    font-size: 16px;
+}
+
+.hope {
+    text-shadow: 5px 15px 10px palevioletred;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.click {
+    color: rgb(238, 3, 81);
+    font-size: 18px;
+    padding: 140px;
+    text-shadow: 5px 15px 10px palevioletred;
+}
+
+.sticker img {
+    width: 50px;
+    height: 50px;
+    position: relative;
+    z-index: 20;
+    transform: translateX(-42%);
+    left: 42%;
+    top: 100px;
+    animation: untoldcoding 0.8s linear infinite;
+}
+
+@keyframes untoldcoding {
+    0% {
+        transform: scale(1.05);
+    }
+
+    70% {
+        transform: scale(1.0);
+    }
+
+    100% {
+        transform: scale(0.8);
+    }
+}
+
+.photo {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.photo img {
+    width: 150px;
+    height: 300px;
+    object-fit: contain;
+    overflow: hidden;
+    padding: 5px;
+}
+
+.header {
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 36%;
+    top: 30px;
+    font-size: 32px;
+    gap: 15px;
+    font-weight: 900;
+    color: rgb(238, 3, 81);
+    animation: char-transform 0.8s;
+}
+
+@keyframes char-transform {
+    0% {
+        opacity: 0;
+        transform: translateY(50%);
+    }
+
+    70% {
+        transform: translateY(-6%);
+    }
+
+    90% {
+        transform: translateY(1%);
+    }
+
+    to {
+        transform: translateY(0%);
+    }
+}
+
+.click img {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    z-index: 20;
+    transform: translateX(-42%);
+    left: 48%;
+    top: 150px;
+    z-index: -1;
+}

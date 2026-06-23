@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.birth {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./photo1/image10.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header {
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 25%;
+    top: 30px;
+    font-size: 32px;
+    gap: 15px;
+    font-weight: 900;
+    color: rgb(238, 3, 81);
+    animation: char-transform 0.8s;
+}
+
+@keyframes char-transform {
+    0% {
+        opacity: 0;
+        transform: translateY(50%);
+    }
+
+    70% {
+        transform: translateY(-6%);
+    }
+
+    90% {
+        transform: translateY(1%);
+    }
+
+    to {
+        transform: translateY(0%);
+    }
+}
+
+.cakestand {
+    width: 150px;
+    height: 4px;
+    background-color: #bb8855;
+    position: absolute;
+    left: 25%;
+    top: 70%;
+    border-radius: 50px;
+}
+
+
+.cake1 {
+    width: 140px;
+    height: 25px;
+    background-color: #fff68f;
+    position: absolute;
+    left: 27%;
+    top: 63.6%;
+    border-radius: 50px;
+}
+
+
+.cake2 {
+    width: 140px;
+    height: 25px;
+    background-color: #ffafdb;
+    position: absolute;
+    left: 27%;
+    top: 55.7%;
+    border-radius: 50px;
+    z-index: 2;
+}
+
+.cake4 {
+    width: 140px;
+    height: 10px;
+    background-color: #bb8855;
+    position: absolute;
+    left: 27%;
+    top: 62%;
+    border-radius: 50px;
+}
+
+.cake5 {
+    width: 140px;
+    height: 10px;
+    background-color: #bb8855;
+    position: absolute;
+    left: 27%;
+    top: 54%;
+    border-radius: 50px;
+    z-index: 2;
+}
+
+.cake3 {
+    width: 135px;
+    height: 25px;
+    background-color: #fff8ae;
+    position: absolute;
+    left: 27%;
+    top: 48%;
+    border-radius: 50px;
+}
+
+.cake6 {
+    width: 135px;
+    height: 25px;
+    background-color: #713810;
+    position: absolute;
+    left: 27%;
+    top: 41%;
+    border-radius: 55px;
+}
+
+.cake7 {
+    width: 15px;
+    height: 45px;
+    position: absolute;
+    left: 0;
+    background-color: #713810;
+    border-radius: 55px;
+    box-shadow: 15px 20px #fff8ae, 30px 5px #713810, 45px 8px #fff8ae,
+        60px 0px #713810, 75px 3px #fff8ae, 90px 6px #713810, 105px 15px #fff8ae,
+        120px 2px #713810;
+}
+
+.candle {
+    width: 8px;
+    height: 45px;
+    background-color: #662200;
+    position: absolute;
+    top: -180%;
+    left: 45%;
+}
+
+.fire {
+    width: 10px;
+    height: 25px;
+    background-color: #f4d03f;
+    position: absolute;
+    top: -280%;
+    left: 44.2%;
+    border-radius: 50%;
+    animation: untoldcoding 0.5s linear infinite;
+    animation: float 0.5s all ease-in-out;
+}
+
+@keyframes untoldcoding {
+    0% {
+        transform: scale(1.05);
+    }
+
+    70% {
+        transform: scale(1.0);
+    }
+
+    100% {
+        transform: scale(0.8);
+    }
+}
+
+
+.cake {
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    left: 35%;
+    top: 20%;
+    animation: flip 18s linear;
+}
+
+@keyframes flip {
+    0% {
+        transform: scale(0.5);
+    }
+
+    100% {
+        transform: scale(1.05);
+    }
+}
+
+.song {
+    position: absolute;
+    top: 70%;
+    left: 35%;
+    animation: flip 0.5s linear;
+}
+
+@keyframes flip {
+    0% {
+        transform: scale(0.5);
+    }
+
+    100% {
+        transform: scale(1.05);
+    }
+}
